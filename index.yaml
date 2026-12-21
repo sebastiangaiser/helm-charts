@@ -175,6 +175,21 @@ entries:
     version: 0.1.0
   vaultwarden:
   - apiVersion: v2
+    appVersion: 1.38.0
+    created: "2026-12-21T06:44:31.410745234Z"
+    description: A Helm chart for deploying Vaultwarden to Kubernetes
+    digest: d57ac7d91a1de9c609aaff8434c27035b4e34a18ff93f47c16124e600786c2d9
+    icon: https://raw.githubusercontent.com/bitwarden/brand/master/icons/icon.svg
+    kubeVersion: '>=1.23.0'
+    name: vaultwarden
+    sources:
+    - https://github.com/dani-garcia/vaultwarden
+    - https://github.com/sebastiangaiser/helm-charts/
+    type: application
+    urls:
+    - https://github.com/sebastiangaiser/helm-charts/releases/download/vaultwarden-1.2.0/vaultwarden-1.2.0.tgz
+    version: 1.2.0
+  - apiVersion: v2
     appVersion: 1.37.5
     created: "2026-11-02T05:57:44.496453576Z"
     description: A Helm chart for deploying Vaultwarden to Kubernetes
@@ -1129,4 +1144,4 @@ entries:
     urls:
     - https://github.com/sebastiangaiser/helm-charts/releases/download/vaultwarden-0.2.0/vaultwarden-0.2.0.tgz
     version: 0.2.0
-generated: "2026-11-02T05:57:44.496661921Z"
+generated: "2026-12-21T06:44:31.411029133Z"
